@@ -5,6 +5,6 @@ Rayhan Ferdous
 SR Lab, U of S
 
 # What's new from v2.2.2 ?
-1. Conditionals and new operations are added
+1. Conditionals and new operations added
 2. Bug fixes
-3. Model was revised
+3. Model revised
